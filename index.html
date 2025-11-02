@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Temperatura</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box-container">
+    <h1>Conversor de Temperatura</h1>
+
+    <form>
+      <h2>Digite a temperatura:</h2>
+      <input type="number" class="input_valor" placeholder="Digite o valor">
+      <select class="input">
+        <option value="celsius">Celsius (°C)</option>
+        <option value="fahrenheit">Fahrenheit (°F)</option>
+        <option value="kelvin">Kelvin (K)</option>
+      </select>
+
+      <h2>Converter para:</h2>
+      <select class="output">
+        <option value="celsius">Celsius (°C)</option>
+        <option value="fahrenheit">Fahrenheit (°F)</option>
+        <option value="kelvin">Kelvin (K)</option>
+      </select>
+
+      <button id="converter" type="button">Converter</button>
+      <button id="limpar" type="reset">Limpar</button>
+    </form>
+
+    <div class="resultado">
+      <h2>Resultado:</h2>
+      <h3 class="resultado_final">---</h3>
+    </div>
+  </div>
+
+  <footer>© 2025 - Conversorr</footer>
+  <script src="script.js"></script>
+</body>
+</html>
